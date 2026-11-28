@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 27/11/2026 — 550 entradas no mapcycle (VPS real), 539 campanhas no site.
+> Última atualização: 28/11/2026 — 553 entradas no mapcycle (VPS real), 542 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -338,6 +338,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | rc_towerdefense | - |
 | reco | - |
 | rede0 | rede1, rede2, rede3, rede4, rede5, rede6_1, rede7, rede8 |
+| rede_db1 | rede_db2 |
 | redmarket | - |
 | residual_point_lobby | rp_c00_lobby, rp_c00, rp_c00_m1, rp_c00_m2, rp_c00_m3, rp_c00_m4, rp_c00_m5, rp_c01, rp_c02, rp_c03_m1, rp_c03_m2, rp_c04, rp_c05, rp_c06, rp_c07_m1, rp_c07_m2sewer, rp_c07_m2surface, rp_c08_m1sewer, rp_c08_m1surface, rp_c08_m2sewer, rp_c08_m2surface, rp_c08_m3, rp_c08_m3surface, rp_c08_m4, rp_c09, rp_c10_m1, rp_c11, rp_c12_m1, rp_c12_m3, rp_c13_m2a, rp_c13_m2b, rp_c13_m4, rp_c14, rps_surface (56 BSPs) |
 | resist1 | - |
@@ -356,10 +357,12 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | run3_r | - |
 | rv_c2ac1_fd | rv_c2ac2c_v1, rv_c2ac2_v2 |
 | sa13_1 | sa13_2, sa13_3, sa13_4, sa13_5, sa13_6, sa13_7, sa13_8, sa13_9, sa13_10, sa13_11, sa13_12, sa13_13, sa13_14, sa13_15, sa13_16, sa13_17 |
+| sandscroll | sandscroll2 |
 | sandstone | - |
 | santas_workshop | santas_workshop_pt2 |
 | sbo-escape | - |
 | sc_activist-1 | sc_activist-2 |
+| sc_alamo | - |
 | sc_another | - |
 | sc_anotherv2_beta | - |
 | sc_argentina-series | sc_argentina-series2, sc_argentina-series3, sc_argentina-series4 |
