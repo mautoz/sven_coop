@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 28/11/2026 — 553 entradas no mapcycle (VPS real), 542 campanhas no site.
+> Última atualização: 04/12/2026 — 553 entradas no mapcycle (VPS real), 542 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -87,7 +87,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | bts_rc | - |
 | btw1 | btw2 |
 | btx1 | btx2, btx3, btx4, btx5, btx6 |
-| cad_ctraining | cad_lab1, cad_merged00, cad_merged01, cad_merged02, cad_merged03, cad_merged04, cad_merged05, cad_merged06, cad_merged07, cad_merged08, cad_merged09, cad_outro |
+| cad_merged00 | cad_lab1, cad_merged01, cad_merged02, cad_merged03, cad_merged04, cad_merged05, cad_merged06, cad_merged07, cad_merged08, cad_merged09, cad_outro |
 | caged-1 | caged-2, caged-3, caged_bonus |
 | case1 | case2, case3, case4, case5, case6, case7, case8, case9 |
 | cassault1 | - |
@@ -594,3 +594,4 @@ Mapas que foram instalados mas removidos do ciclo por problemas identificados. M
 | `reverse_half_life.7z` | `rev_hl_c17` (entrada) → rev_hl_c16_a4, rev_hl_c16_a3, rev_hl_c16_a2, rev_hl_c16_a1, rev_hl_c15, rev_hl_c14, rev_hl_c13_a4, rev_hl_c13_a3, rev_hl_c13_a2, rev_hl_c13_a1, rev_hl_c12, rev_hl_c11_a5, rev_hl_c11_a4, rev_hl_c11_a3, rev_hl_c11_a2, rev_hl_c11_a1, rev_hl_c10, rev_hl_c09, rev_hl_c08_a2, rev_hl_c08_a1, rev_hl_c07_a2, rev_hl_c07_a1, rev_hl_c06, rev_hl_c05_a3, rev_hl_c05_a2, rev_hl_c05_a1, rev_hl_c04, rev_hl_c03, rev_hl_c02_a2, rev_hl_c02_a1, rev_hl_c01_a2, rev_hl_c01_a1 *(ordem reversa — FORA do mapcycle por ora (25/10): saída do c11_a4 leva ao hl_c11_a5; fix testado no local, aguardando decisão/resposta do autor)* | 25/10/2026 | Reverse Half-Life (joga de trás pra frente). Instalado, mas fora do mapcycle por causa de um bug na saída do `rev_hl_c11_a4`; volta quando o fix for testado. |
 | `crablegs`, `thedoormonster`, `sniper4` | `crablegs`, `thedoormonster`, `sniper4` | 15/11/2026 | Jogabilidade fraca: mapas muito curtos e sem propósito. Arquivos continuam no servidor, só saíram do mapcycle. |
 | `underground_shelter_v1` | `underground_shelter_v1` | 15/11/2026 | Mapa com bug. Arquivos continuam no servidor, só saiu do mapcycle. |
+| `cad_ctraining` (Cleaners Adventures) | `cad_ctraining` | 04/12/2026 | Mapa de treino da campanha derrubava o servidor ao carregar (41 quedas em 68 tentativas, mar–dez/2026). A campanha agora começa no `cad_merged00`; o treino continua no servidor, acessível por admin. |
