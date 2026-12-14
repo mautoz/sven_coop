@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 04/12/2026 — 553 entradas no mapcycle (VPS real), 542 campanhas no site.
+> Última atualização: 14/12/2026 — 560 entradas no mapcycle (VPS real), 549 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -67,6 +67,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | black_haze | - |
 | blackfacility | - |
 | blackfacility2 | - |
+| BlackMesaArena | BlackMesaArena2 |
 | blackmesaepf | - |
 | blackops | - |
 | bluecell_r | - |
@@ -179,6 +180,9 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | failure_1 | failure_2, failure_3 |
 | fallback_fire1 | fallback_fire2 |
 | fallback_ice1 | fallback_ice2, fallback_ice3 |
+| fallguys | - |
+| fallguys_s2 | - |
+| fallguys_s3 | - |
 | fate0 | fate1, fate2, fate3 |
 | fescape | - |
 | ffl_a | ffl_b |
@@ -264,6 +268,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | lostmaze | - |
 | loz1_forest | loz2_tree |
 | lv_colony | - |
+| madcrabs1 | madcrabs2 |
 | matmanizm | - |
 | mboxv3 | - |
 | meat_of_yas | - |
@@ -383,6 +388,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | sc_crazylab_final | - |
 | sc_dark_seekers_final | sc_dark_seekers_2_final |
 | sc_darknebula | - |
+| sc_dead_zone1-2m | sc_dead_zone3_final, sc_dead_zone4_final, sc_dead_zone4-2_final |
 | sc_defend_base3a_en | - |
 | sc_defmap_v3 | - |
 | sc_doc | - |
@@ -395,6 +401,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | sc_face | - |
 | sc_fathom24 | - |
 | sc_fortress_r | - |
+| sc_frogger_final | - |
 | sc_frostfire_beta1 | - |
 | sc_fuga | warningcitymulp, warningcity2mulp, warningcity3mulp, warningc, llampyalto, dejabu |
 | sc_grapplejumps | - |
