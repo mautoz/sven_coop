@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 14/12/2026 — 560 entradas no mapcycle (VPS real), 549 campanhas no site.
+> Última atualização: 20/12/2026 — 561 entradas no mapcycle (VPS real), 550 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -540,6 +540,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | tox_surface-a | tox_surface-b, tox_surface-c |
 | tox_xen1 | tox_xen2 |
 | trainhelp | - |
+| trespasser1 | trespasser2, trespasser3 |
 | tubers_r | - *(admin only — muito pesado, causa lag intenso)* |
 | turretfortress | - |
 | twhltower_1 | twhltower_2 |
