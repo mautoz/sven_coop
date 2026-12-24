@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 20/12/2026 — 561 entradas no mapcycle (VPS real), 550 campanhas no site.
+> Última atualização: 24/12/2026 — 562 entradas no mapcycle (VPS real), 551 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -262,6 +262,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | leprechaun1 | leprechaun2, leprechaun3, leprechaun3-2 |
 | letonguebasev3 | - |
 | life_send1 | life_send2, life_send3, life_send4, life_send5, life_send6, life_send7, life_send8, life_send9, life_send_ending |
+| lightupthenight-u1 | - |
 | ll_hc | ll_0, ll_1a1a, ll_1a1b, ll_1a2, ll_1a3, ll_2a1, ll_2a2, ll_2a3, ll_2a4a, ll_2a4b, ll_2a5, ll_3a1, ll_3a2 |
 | lobbyjumpingv1 | - |
 | lost-world | - |
