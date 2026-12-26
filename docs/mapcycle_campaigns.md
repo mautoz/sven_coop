@@ -1,6 +1,6 @@
 # Sven Co-op — Mapcycle e Campanhas
 
-> Última atualização: 24/12/2026 — 562 entradas no mapcycle (VPS real), 551 campanhas no site.
+> Última atualização: 25/12/2026 — 571 entradas no mapcycle (VPS real), 560 campanhas no site.
 
 ## Fonte dos mapas
 
@@ -42,6 +42,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | alienshooter_demo | - |
 | ani1 | ani2, ani3, ani4 |
 | aniquilacion | - |
+| anticlimax | anticlimax2, anticlimax3, anticlimax_final_bad, anticlimax_final_good |
 | arcad_2v1 | - |
 | arcad_v1 | arcad2_v1 |
 | arctic_incident_1 | arctic_incident_2 |
@@ -98,6 +99,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | cg_xv | - |
 | chan_toybox | - |
 | chdeep0 | chdeep0a, chdeep0b, chdeep0c, chdeep0d, chdeep1, chdeep2, chdeep3, chdeep4, chdeep5, chdeep6, chdeep7, chdeep8, chdeep9, chdeep10, chdeep11, chdeep12, chdeep13, chdeep14, chdeep15, chdeep16, chdeep17, chdeep18, chdeep19, chdeep_train |
+| citadel_merged1 | citadel_merged2 |
 | civildefence | - |
 | clockwork | - |
 | clonelab | - |
@@ -127,6 +129,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | d2_prison_1 | d2_prison_002 |
 | dark_life | - |
 | darkstar_merged01 | darkstar_merged02, darkstar_merged03, darkstar_merged04, darkstar_merged05 |
+| davsub1 | davsub2, davsub2a, davsub3, davsub3a, davsub4 |
 | davtrain-1 | davtrain-2 |
 | dbjr | - |
 | dbm_r_1 | - |
@@ -223,6 +226,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | host_error | - |
 | hplanet | - |
 | hr_dream-1 | hr_dream-2, hr_dream-3, hr_dream-4 |
+| hr_redridge1 | hr_redridge2, hr_redridge3, hr_redridge4, hr_redridge5, hr_redridge6, hr_redridge7, hr_redridge8, hr_redridge9, hr_redridge10 |
 | htc_1 | htc_2, htc_3 |
 | icestormx | - |
 | idolhunt0 | idolhunt1, idolhunt2, idolhunt3 |
@@ -420,6 +424,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | sc_night | - |
 | sc_npp | - |
 | sc_nuclear_b01 | - |
+| sc_opd | - |
 | sc_persia | - |
 | sc_phantasmish_beta | - |
 | sc_powernode | - |
@@ -454,6 +459,7 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | sc_wars | - |
 | sc_waterflow | - |
 | sc_waterworks | - |
+| sc_worlds | - |
 | scary_dark_house | - |
 | sciguard2 | - |
 | secretcity_r_1 | secretcity_r_2, secretcity_r_3, secretcity_r_4, secretcity_r_5, secretcity_r_5x, secretcity_r_6, secretcity_r_die, secretcity_r_k, secretcity_r_k2, secretcity_r_frac, secretcity_r_red|
@@ -496,14 +502,17 @@ Antes de reportar um mapa ausente ou sugerir novos, verifique se ele está dispo
 | stfu_and_climb | - |
 | storagearea2 | - |
 | subsurface | - |
+| suicide_run | - |
 | surfacerun | - |
 | suspension | - |
 | sv_crystal_mission_1a | sv_crystal_mission_2a, sv_crystal_mission_3a, sv_crystal_mission_4a |
 | sv_question | - |
 | svencontra2_1a | svencontra2_1b, svencontra2_2a, svencontra2_2b |
 | svencoop1 | svencoop2 |
+| svenergy | - |
 | svor01-2 | - |
 | swars_installation | - |
+| syowa_japan | - |
 | t0a0 | t0a0a, t0a0b1, t0a0b2, t0a0c, t0a0d |
 | tb_caves | tb_city_of_vilcabamba |
 | tc_1 | - |
