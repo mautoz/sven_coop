@@ -7,8 +7,9 @@ O server utiliza alguns plugins prontos e disponíveis na internet pelos própri
 | Plugin | Tipo | Fonte | Status |
 |---|---|---|---|
 | Insurgency Weapons | AngelScript | KernCore91 | ✅ Funcionando |
-| CLevels (SCXPM RPG) | AngelScript | JulianR0 (fork [mautoz/CLevels](https://github.com/mautoz/CLevels){target="_blank"}) | ✅ Funcionando (versão corrigida desde 25/11/2026: daily rewards, HUD, níveis) |
+| CLevels (SCXPM RPG) | AngelScript | JulianR0 (fork [mautoz/CLevels](https://github.com/mautoz/CLevels){target="_blank"}) | ✅ Funcionando (versão corrigida desde 25/11/2026: daily rewards, HUD, níveis; conquistas novas 58–72 em dezembro) |
 | RockTheVote | AngelScript | MrOats | ✅ Funcionando |
+| PlayerManagement | AngelScript | Sven Co-op Team (plugin de exemplo do jogo) | ✅ Funcionando (requer admin: slap, slay, kick, ban) |
 | Nightvision | AngelScript | CubeMath | ✅ Funcionando |
 | Teleport | AngelScript | CubeMath | ✅ Funcionando |
 | SimpleGrab | AngelScript | wootguy | ✅ Funcionando (requer admin) |
@@ -16,8 +17,10 @@ O server utiliza alguns plugins prontos e disponíveis na internet pelos própri
 | AFBase + expansions | AngelScript | wootguy / Zode | ✅ Funcionando (requer admin) |
 | Hookmod (AFBase) | AngelScript | Zode | ✅ Funcionando (só admin, flag y) |
 | Hats (AFBase) | AngelScript | Zode | ✅ Funcionando (`hat menu` no chat) |
+| BalloonMod (AFBase) | AngelScript | Zode | ✅ Funcionando (requer admin) |
 | Lt-Parachute | AngelScript | ltibm | ✅ Funcionando |
 | AntiBlock | AngelScript | wootguy | ✅ Funcionando |
+| ChatSounds | AngelScript | wootguy | ✅ Funcionando desde 18/12/2026 (153 sons; `.sounds` lista, `.csoff`/`.cson` desliga/liga só para você) |
 | Spectate | AngelScript | wootguy | ✅ Funcionando (modo espectador) |
 | rgbglows | AngelScript | Grunt San ([GameBanana](https://gamebanana.com/mods/582240){target="_blank"}) | ✅ Funcionando (`.glow` abre o menu; `.glow brazil` etc. = cores do país; `.noglow`) |
 | PlayerHelp | AngelScript | mautoz | ✅ Funcionando (`say /commands`) |
@@ -27,9 +30,11 @@ O server utiliza alguns plugins prontos e disponíveis na internet pelos própri
 | mau_goto_pos | AngelScript | mautoz | ✅ Funcionando (salva/restaura posição, admin) |
 | mau_thetime | AngelScript | mautoz | ✅ Funcionando (exibe hora do servidor) |
 | mau_punishment | AngelScript | mautoz | ✅ Funcionando (`.slap`, `.hurt`, `.kill`, `.warn`) |
-| mau_revive | AngelScript | mautoz | ⏳ Testado — pendente deploy |
+| mau_revive | AngelScript | mautoz | ✅ Funcionando (revive jogadores, admin) |
 | mau_afk | AngelScript | mautoz | ✅ Funcionando (detecção AFK) |
+| mau_cheats | AngelScript | mautoz | ✅ Funcionando (só admin: `.god`, `.noclip`, `.giveall`… sem ligar `sv_cheats`) |
 | mau_gifts | AngelScript | mautoz | ✅ Funcionando (presentes de Natal: 29/11 a 06/01) |
+| mau_puzzle | AngelScript | mautoz | ✅ Funcionando desde 18/12/2026 (quebra-cabeça de Natal: peças nos presentes, `.puzzle`; prêmio 10.000 XP + 1 medalha) |
 | mau_trail | AngelScript | mautoz | ✅ Funcionando (`.trail <cor>`, `.trail brazil` = bandeira, `.trail off`) |
 | Vox | nativo Sven | Sven Co-op Team | ❌ Desativado |
 | Yell | AngelScript | sample | ❌ Desativado |
@@ -47,6 +52,6 @@ O server utiliza alguns plugins prontos e disponíveis na internet pelos própri
 | RockTheVote | [MrOats/AngelScript_SC_Plugins](https://github.com/MrOats/AngelScript_SC_Plugins/releases/tag/RTV_v4.0){target="_blank"} |
 | Nightvision + Teleport | [CubeMath/UCHFastDL2](https://github.com/CubeMath/UCHFastDL2/tree/master/svencoop/scripts/plugins){target="_blank"} |
 | Lt-Parachute | [ltibm/Lt-Parachute](https://github.com/ltibm/Lt-Parachute){target="_blank"} |
-| wootguy (SimpleGrab, Portal, AFBase, AntiBlock, Spectate) | [github.com/wootguy](https://github.com/wootguy){target="_blank"} |
-| Zode (Hookmod, Hats) | [wootguy/AfbaseExpansions](https://github.com/wootguy/AfbaseExpansions){target="_blank"} |
+| wootguy (SimpleGrab, Portal, AFBase, AntiBlock, Spectate, ChatSounds) | [github.com/wootguy](https://github.com/wootguy){target="_blank"} |
+| Zode (Hookmod, Hats, BalloonMod) | [wootguy/AfbaseExpansions](https://github.com/wootguy/AfbaseExpansions){target="_blank"} |
 | rgbglows | [gamebanana.com/mods/582240](https://gamebanana.com/mods/582240){target="_blank"} |
